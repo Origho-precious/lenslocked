@@ -13,7 +13,7 @@ import (
 	"net/http"
 	"path/filepath"
 
-	"github.com/gorilla/csrf"
+	csrf "filippo.io/csrf/gorilla"
 )
 
 type public interface {

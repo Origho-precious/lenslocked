@@ -11,9 +11,9 @@ import (
 	"os"
 	"strconv"
 
+	csrf "filippo.io/csrf/gorilla"
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
-	"github.com/gorilla/csrf"
 	"github.com/joho/godotenv"
 )
 
